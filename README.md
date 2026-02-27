@@ -1,16 +1,22 @@
-# Tech Nexus - Pass & Certificates Sender
+# Welcome to your Lovable project
 
 ## Project info
 
-A powerful tool for sending personalized certificates and passes to attendees. Designed to make bulk distribution of digital credentials effortless and professional.
+**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
+**Use Lovable**
+
+Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+
+Changes made via Lovable will be committed automatically to this repo.
+
 **Use your preferred IDE**
 
-You can work locally using your own IDE by cloning this repo and making changes. Push your changes to update the repository.
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -56,8 +62,13 @@ This project is built with:
 
 ## How can I deploy this project?
 
-You can deploy this project using various platforms like Vercel, Netlify, or any other hosting service that supports Node.js and React applications. Follow the deployment guides for your chosen platform.
+Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
 
-## Technology Stack
+## Can I connect a custom domain to my Lovable project?
 
-This project uses modern web technologies for building scalable AI-powered design applications.
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+# Tech-Nexus-Community-Project
