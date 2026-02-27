@@ -53,10 +53,7 @@ const LandingPage = () => {
       {/* Nav */}
       <nav className="fixed top-0 left-0 right-0 z-50 glass">
         <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-          <div className="flex items-center gap-3">
-            <img src="/tech-nexus-logo.png" alt="Tech Nexus" className="h-10 w-10 rounded-full" />
-            <span className="text-xl font-bold font-display gradient-text">Tech Nexus</span>
-          </div>
+          <span className="text-xl font-bold font-display gradient-text">Tech Nexus</span>
           <div className="flex items-center gap-3">
             <Button variant="ghost" size="sm" onClick={() => navigate("/dashboard")}>
               Admin Login
@@ -76,18 +73,9 @@ const LandingPage = () => {
 
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6 }}
-            className="mb-6 flex justify-center"
-          >
-            <img src="/tech-nexus-logo.png" alt="Tech Nexus" className="h-24 w-24 rounded-full shadow-lg" />
-          </motion.div>
-
-          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            transition={{ duration: 0.6 }}
           >
             <span className="inline-block px-4 py-1.5 rounded-full text-xs font-medium bg-primary/10 text-primary mb-6">
               Automation Platform for Tech Communities
@@ -98,20 +86,20 @@ const LandingPage = () => {
             className="text-5xl md:text-7xl font-bold font-display leading-tight mb-6"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
+            transition={{ duration: 0.7, delay: 0.1 }}
           >
-            Tech Nexus - Passes & Certificates{" "}
-            <span className="gradient-text">Sender</span>
+            One Excel. One Template.{" "}
+            <span className="gradient-text">Unlimited Passes & Certificates.</span>
           </motion.h1>
 
           <motion.p
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
+            transition={{ duration: 0.6, delay: 0.25 }}
           >
-            Upload your attendee list, design your certificates and passes, and let Tech Nexus
-            handle the rest — from PDF generation to bulk email delivery.
+            Design your template, upload your attendee list, and let Tech Nexus handle
+            the rest — from PDF generation to email delivery.
           </motion.p>
 
           <motion.div

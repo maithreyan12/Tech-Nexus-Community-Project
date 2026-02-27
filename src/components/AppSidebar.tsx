@@ -32,8 +32,7 @@ export function AppSidebar() {
   return (
     <Sidebar collapsible="icon">
       <SidebarContent>
-        <div className="px-4 py-5 flex items-center gap-2">
-          <img src="/tech-nexus-logo.png" alt="Tech Nexus" className="h-9 w-9 rounded-full" />
+        <div className="px-4 py-5">
           {!collapsed && (
             <span className="text-lg font-bold font-display gradient-text">Tech Nexus</span>
           )}
