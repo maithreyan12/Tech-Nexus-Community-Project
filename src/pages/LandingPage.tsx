@@ -53,7 +53,10 @@ const LandingPage = () => {
       {/* Nav */}
       <nav className="fixed top-0 left-0 right-0 z-50 glass">
         <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-          <span className="text-xl font-bold font-display gradient-text">Tech Nexus</span>
+          <div className="flex items-center gap-2.5 cursor-pointer" onClick={() => navigate("/")}>
+            <img src="/tech-nexus-icon.png" alt="Tech Nexus Logo" className="h-8 w-8 object-contain" />
+            <span className="text-xl font-bold font-display gradient-text">Tech Nexus</span>
+          </div>
           <div className="flex items-center gap-3">
             <Button variant="ghost" size="sm" onClick={() => navigate("/dashboard")}>
               Admin Login
@@ -212,7 +215,10 @@ const LandingPage = () => {
       {/* Footer */}
       <footer className="border-t border-border py-10 px-6">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <span className="font-display font-bold gradient-text">Tech Nexus</span>
+          <div className="flex items-center gap-2">
+            <img src="/tech-nexus-icon.png" alt="Tech Nexus Logo" className="h-6 w-6 object-contain" />
+            <span className="font-display font-bold gradient-text">Tech Nexus</span>
+          </div>
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} Tech Nexus. All rights reserved.
           </p>
